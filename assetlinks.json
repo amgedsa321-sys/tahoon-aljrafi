@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.tahoon_aljrafi_3bjt.twa",
+        "sha256_cert_fingerprints": ["C7:C7:23:A8:66:F9:22:B0:BA:0D:00:79:11:6B:DD:00:82:A6:6F:90:F4:9A:CD:66:9B:26:31:FC:AF:DE:62:B6"]
+      }
+    }]
